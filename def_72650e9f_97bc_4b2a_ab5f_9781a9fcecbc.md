@@ -31,7 +31,7 @@
   </tr>
   <tr>
     <th>guestConfiguration</th>
-    <td>@{name=AzureWindowsBaseline; version=1.*; configurationParameter=}</td>
+    <td>@{version=1.*; name=AzureWindowsBaseline; configurationParameter=}</td>
   </tr>
   <tr>
     <th>requiredProviders</th>
@@ -116,8 +116,8 @@
     "metadata": {
       "category": "Guest Configuration",
       "guestConfiguration": {
-        "name": "AzureWindowsBaseline",
         "version": "1.*",
+        "name": "AzureWindowsBaseline",
         "configurationParameter": {
           "BaselineSettings": "AzureWindowsBaseline;BaselineSettings"
         }
@@ -159,8 +159,8 @@
         "metadata": {
           "description": "A customized Baseline Security JSON payload, for customizing security rules",
           "displayName": "Baseline Settings",
-          "portalReview": "true",
-          "strongType": "MachineConfiguration/BaselineSettings"
+          "strongType": "MachineConfiguration/BaselineSettings",
+          "portalReview": "true"
         },
         "type": "String"
       }
@@ -330,8 +330,8 @@
           {
             "allOf": [
               {
-                "value": "[parameters('IncludeArcMachines')]",
-                "equals": "true"
+                "equals": "true",
+                "value": "[parameters('IncludeArcMachines')]"
               },
               {
                 "anyOf": [

@@ -337,8 +337,8 @@
       "then": {
         "effect": "[parameters('effect')]",
         "details": {
-          "type": "Microsoft.GuestConfiguration/guestConfigurationAssignments",
           "name": "AzureLinuxVMEncryptionCompliance",
+          "type": "Microsoft.GuestConfiguration/guestConfigurationAssignments",
           "existenceCondition": {
             "field": "Microsoft.GuestConfiguration/guestConfigurationAssignments/complianceStatus",
             "equals": "Compliant"

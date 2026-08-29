@@ -124,8 +124,8 @@
       "then": {
         "effect": "[parameters('effect')]",
         "details": {
-          "type": "Microsoft.Sql/servers/securityAlertPolicies",
           "name": "Default",
+          "type": "Microsoft.Sql/servers/securityAlertPolicies",
           "existenceCondition": {
             "field": "Microsoft.Sql/servers/securityAlertPolicies/state",
             "equals": "Enabled"

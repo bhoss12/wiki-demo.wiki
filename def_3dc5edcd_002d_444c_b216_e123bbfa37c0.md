@@ -31,7 +31,7 @@
   </tr>
   <tr>
     <th>guestConfiguration</th>
-    <td>@{name=AzureWindowsVMEncryptionCompliance; version=1.*}</td>
+    <td>@{version=1.*; name=AzureWindowsVMEncryptionCompliance}</td>
   </tr>
   <tr>
     <th>requiredProviders</th>
@@ -101,8 +101,8 @@
     "metadata": {
       "category": "Guest Configuration",
       "guestConfiguration": {
-        "name": "AzureWindowsVMEncryptionCompliance",
-        "version": "1.*"
+        "version": "1.*",
+        "name": "AzureWindowsVMEncryptionCompliance"
       },
       "requiredProviders": [
         "Microsoft.GuestConfiguration"

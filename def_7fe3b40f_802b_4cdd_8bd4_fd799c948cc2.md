@@ -116,8 +116,8 @@
       "then": {
         "effect": "[parameters('effect')]",
         "details": {
-          "type": "Microsoft.Security/pricings",
           "name": "SqlServers",
+          "type": "Microsoft.Security/pricings",
           "existenceCondition": {
             "field": "Microsoft.Security/pricings/pricingTier",
             "equals": "Standard"

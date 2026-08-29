@@ -116,8 +116,8 @@
       "then": {
         "effect": "[parameters('effect')]",
         "details": {
-          "type": "Microsoft.Security/assessments",
           "name": "1ff0b4c9-ed56-4de6-be9c-d7ab39645926",
+          "type": "Microsoft.Security/assessments",
           "existenceCondition": {
             "field": "Microsoft.Security/assessments/status.code",
             "in": [
