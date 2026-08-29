@@ -159,8 +159,8 @@
         "metadata": {
           "description": "A customized Baseline Security JSON payload, for customizing security rules",
           "displayName": "Baseline Settings",
-          "strongType": "MachineConfiguration/BaselineSettings",
-          "portalReview": "true"
+          "portalReview": "true",
+          "strongType": "MachineConfiguration/BaselineSettings"
         },
         "type": "String"
       }

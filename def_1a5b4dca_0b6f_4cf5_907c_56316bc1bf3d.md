@@ -161,7 +161,6 @@
           "description": "Label query to select Kubernetes resources for policy evaluation. An empty label selector matches all Kubernetes resources.",
           "displayName": "Kubernetes label selector"
         },
-        "type": "Object",
         "schema": {
           "description": "A label selector is a label query over a set of resources. The result of matchLabels and matchExpressions are ANDed. An empty label selector matches all resources.",
           "type": "object",
@@ -174,13 +173,6 @@
                 "type": "object",
                 "additionalProperties": false,
                 "properties": {
-                  "values": {
-                    "description": "values is an array of string values. If the operator is In or NotIn, the values array must be non-empty. If the operator is Exists or DoesNotExist, the values array must be empty.",
-                    "type": "array",
-                    "items": {
-                      "type": "string"
-                    }
-                  },
                   "operator": {
                     "description": "operator represents a key's relationship to a set of values.",
                     "type": "string",
@@ -190,6 +182,13 @@
                       "Exists",
                       "DoesNotExist"
                     ]
+                  },
+                  "values": {
+                    "description": "values is an array of string values. If the operator is In or NotIn, the values array must be non-empty. If the operator is Exists or DoesNotExist, the values array must be empty.",
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
                   },
                   "key": {
                     "description": "key is the label key that the selector applies to.",
@@ -212,7 +211,8 @@
               "minProperties": 1
             }
           }
-        }
+        },
+        "type": "Object"
       },
       "namespaces": {
         "metadata": {
@@ -257,16 +257,16 @@
           "excludedNamespaces": "[parameters('excludedNamespaces')]",
           "labelSelector": "[parameters('labelSelector')]",
           "namespaces": "[parameters('namespaces')]",
+          "source": "[parameters('source')]",
+          "warn": "[parameters('warn')]",
           "templateInfo": {
             "sourceType": "PublicURL",
             "url": "https://store.policy.core.windows.net/kubernetes/ingress-https-only/v2/template.yaml"
           },
-          "source": "[parameters('source')]",
           "apiGroups": [
             "extensions",
             "networking.k8s.io"
           ],
-          "warn": "[parameters('warn')]",
           "kinds": [
             "Ingress"
           ]
