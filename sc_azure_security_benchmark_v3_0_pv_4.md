@@ -22,14 +22,14 @@
 ```mermaid
 pie title Resources Compliance State
 %%{init: {'theme': 'base', 'themeVariables': { 'pie1': '#428000', 'pie2': '#FF0000', 'pieTitleTextSize': '20px', 'pieStrokeWidth': '1px', 'pieOuterStrokeWidth': '1px', 'pieLegendTextSize': '14px'}}}%%
-"Compliant": 2
-"Non-Compliant": 3
+"Compliant": 1
+"Non-Compliant": 0
 
 ```
 
 | Compliant |  Non Compliant |  Conflict |  Exempt |  Compliance Rating |
 | :----: | :----: | :----: | :----: | :----: |
-|  2 | 3 | 0 | 0 | $\color{#FF0000}{\textsf 40\\%  \space (2 \space out \space of \space 5)}$ |
+|  0 | 0 | 0 | 0 | $\color{#008000}{\textsf 100\\%  \space (0 \space out \space of \space 0)}$ |
 
 
 :bulb: **Compliance Rating:**
@@ -48,15 +48,15 @@ pie title Resources Compliance State
 
 |  Initiative |  Reference Id |  Definition |  Initiative Assigned |  Compliance Rating |
 | :----- | :----- | :----- | :----- | :----- |
-|  [1f3afdf9-d0c9-4c3d-847f-89da613e70a8](init_1f3afdf9_d0c9_4c3d_847f_89da613e70a8) | `gcExtOnVMMonitoring` | [ae89ebca-1c92-4898-ac2c-9f63decb045c](def_ae89ebca_1c92_4898_ac2c_9f63decb045c) | TRUE | $\color{#FF0000}{\textsf 0\\%  \space (0 \space out \space of \space 1)}$ |
-|  [1f3afdf9-d0c9-4c3d-847f-89da613e70a8](init_1f3afdf9_d0c9_4c3d_847f_89da613e70a8) | `windowsGuestConfigBaselinesMonitoring` | [72650e9f-97bc-4b2a-ab5f-9781a9fcecbc](def_72650e9f_97bc_4b2a_ab5f_9781a9fcecbc) | TRUE | $\color{#FF0000}{\textsf 0\\%  \space (0 \space out \space of \space 1)}$ |
-|  [1f3afdf9-d0c9-4c3d-847f-89da613e70a8](init_1f3afdf9_d0c9_4c3d_847f_89da613e70a8) | `GuestAttestationExtensionShouldBeInstalledOnSupportedWindowsVirtualMachinesMonitoringEffect` | [1cb4d9c2-f88f-4069-bee0-dba239a57b09](def_1cb4d9c2_f88f_4069_bee0_dba239a57b09) | TRUE | $\color{#FF0000}{\textsf 0\\%  \space (0 \space out \space of \space 1)}$ |
+|  [1f3afdf9-d0c9-4c3d-847f-89da613e70a8](init_1f3afdf9_d0c9_4c3d_847f_89da613e70a8) | `gcExtOnVMMonitoring` | [ae89ebca-1c92-4898-ac2c-9f63decb045c](def_ae89ebca_1c92_4898_ac2c_9f63decb045c) | TRUE | $\color{#008000}{\textsf 100\\%  \space (0 \space out \space of \space 0)}$ |
 |  [1f3afdf9-d0c9-4c3d-847f-89da613e70a8](init_1f3afdf9_d0c9_4c3d_847f_89da613e70a8) | `gcExtOnVMWithNoSAMIMonitoring` | [d26f7642-7545-4e18-9b75-8c9bbdee3a9a](def_d26f7642_7545_4e18_9b75_8c9bbdee3a9a) | TRUE | $\color{#008000}{\textsf 100\\%  \space (0 \space out \space of \space 0)}$ |
+|  [1f3afdf9-d0c9-4c3d-847f-89da613e70a8](init_1f3afdf9_d0c9_4c3d_847f_89da613e70a8) | `windowsGuestConfigBaselinesMonitoring` | [72650e9f-97bc-4b2a-ab5f-9781a9fcecbc](def_72650e9f_97bc_4b2a_ab5f_9781a9fcecbc) | TRUE | $\color{#008000}{\textsf 100\\%  \space (0 \space out \space of \space 0)}$ |
 |  [1f3afdf9-d0c9-4c3d-847f-89da613e70a8](init_1f3afdf9_d0c9_4c3d_847f_89da613e70a8) | `linuxGuestConfigBaselinesMonitoring` | [fc9b3da7-8347-4380-8e70-0a0361d8dedd](def_fc9b3da7_8347_4380_8e70_0a0361d8dedd) | TRUE | $\color{#008000}{\textsf 100\\%  \space (0 \space out \space of \space 0)}$ |
-|  [1f3afdf9-d0c9-4c3d-847f-89da613e70a8](init_1f3afdf9_d0c9_4c3d_847f_89da613e70a8) | `VtpmShouldBeEnabledOnSupportedVirtualMachinesMonitoringEffect` | [1c30f9cd-b84c-49cc-aa2c-9288447cc3b3](def_1c30f9cd_b84c_49cc_aa2c_9288447cc3b3) | TRUE | $\color{#008000}{\textsf 100\\%  \space (1 \space out \space of \space 1)}$ |
-|  [1f3afdf9-d0c9-4c3d-847f-89da613e70a8](init_1f3afdf9_d0c9_4c3d_847f_89da613e70a8) | `previewSecureBootShouldBeEnabledOnSupportedWindowsVirtualMachinesMonitoringEffect` | [97566dd7-78ae-4997-8b36-1c7bfe0d8121](def_97566dd7_78ae_4997_8b36_1c7bfe0d8121) | TRUE | $\color{#008000}{\textsf 100\\%  \space (1 \space out \space of \space 1)}$ |
+|  [1f3afdf9-d0c9-4c3d-847f-89da613e70a8](init_1f3afdf9_d0c9_4c3d_847f_89da613e70a8) | `VtpmShouldBeEnabledOnSupportedVirtualMachinesMonitoringEffect` | [1c30f9cd-b84c-49cc-aa2c-9288447cc3b3](def_1c30f9cd_b84c_49cc_aa2c_9288447cc3b3) | TRUE | $\color{#008000}{\textsf 100\\%  \space (0 \space out \space of \space 0)}$ |
+|  [1f3afdf9-d0c9-4c3d-847f-89da613e70a8](init_1f3afdf9_d0c9_4c3d_847f_89da613e70a8) | `previewSecureBootShouldBeEnabledOnSupportedWindowsVirtualMachinesMonitoringEffect` | [97566dd7-78ae-4997-8b36-1c7bfe0d8121](def_97566dd7_78ae_4997_8b36_1c7bfe0d8121) | TRUE | $\color{#008000}{\textsf 100\\%  \space (0 \space out \space of \space 0)}$ |
 |  [1f3afdf9-d0c9-4c3d-847f-89da613e70a8](init_1f3afdf9_d0c9_4c3d_847f_89da613e70a8) | `GuestAttestationExtensionShouldBeInstalledOnSupportedLinuxVirtualMachinesMonitoringEffect` | [672fe5a1-2fcd-42d7-b85d-902b6e28c6ff](def_672fe5a1_2fcd_42d7_b85d_902b6e28c6ff) | TRUE | $\color{#008000}{\textsf 100\\%  \space (0 \space out \space of \space 0)}$ |
 |  [1f3afdf9-d0c9-4c3d-847f-89da613e70a8](init_1f3afdf9_d0c9_4c3d_847f_89da613e70a8) | `GuestAttestationExtensionShouldBeInstalledOnSupportedLinuxVirtualMachinesScaleSetsMonitoringEffect` | [a21f8c92-9e22-4f09-b759-50500d1d2dda](def_a21f8c92_9e22_4f09_b759_50500d1d2dda) | TRUE | $\color{#008000}{\textsf 100\\%  \space (0 \space out \space of \space 0)}$ |
+|  [1f3afdf9-d0c9-4c3d-847f-89da613e70a8](init_1f3afdf9_d0c9_4c3d_847f_89da613e70a8) | `GuestAttestationExtensionShouldBeInstalledOnSupportedWindowsVirtualMachinesMonitoringEffect` | [1cb4d9c2-f88f-4069-bee0-dba239a57b09](def_1cb4d9c2_f88f_4069_bee0_dba239a57b09) | TRUE | $\color{#008000}{\textsf 100\\%  \space (0 \space out \space of \space 0)}$ |
 |  [1f3afdf9-d0c9-4c3d-847f-89da613e70a8](init_1f3afdf9_d0c9_4c3d_847f_89da613e70a8) | `GuestAttestationExtensionShouldBeInstalledOnSupportedWindowsVirtualMachinesScaleSetsMonitoringEffect` | [f655e522-adff-494d-95c2-52d4f6d56a42](def_f655e522_adff_494d_95c2_52d4f6d56a42) | TRUE | $\color{#008000}{\textsf 100\\%  \space (0 \space out \space of \space 0)}$ |
 |  [1f3afdf9-d0c9-4c3d-847f-89da613e70a8](init_1f3afdf9_d0c9_4c3d_847f_89da613e70a8) | `LinuxVirtualMachineShouldUseSignedAndTrustedBootComponentEffect` | [13a6c84f-49a5-410a-b5df-5b880c3fe009](def_13a6c84f_49a5_410a_b5df_5b880c3fe009) | TRUE | $\color{#008000}{\textsf 100\\%  \space (0 \space out \space of \space 0)}$ |
 |  [1f3afdf9-d0c9-4c3d-847f-89da613e70a8](init_1f3afdf9_d0c9_4c3d_847f_89da613e70a8) | `hciSecuredCoreComplianceMonitoringAtCluster` | [5e6bf724-0154-49bc-985f-27b2e07e636b](def_5e6bf724_0154_49bc_985f_27b2e07e636b) | TRUE | $\color{#008000}{\textsf 100\\%  \space (0 \space out \space of \space 0)}$ |

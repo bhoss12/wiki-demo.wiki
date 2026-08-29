@@ -22,14 +22,14 @@
 ```mermaid
 pie title Resources Compliance State
 %%{init: {'theme': 'base', 'themeVariables': { 'pie1': '#428000', 'pie2': '#FF0000', 'pieTitleTextSize': '20px', 'pieStrokeWidth': '1px', 'pieOuterStrokeWidth': '1px', 'pieLegendTextSize': '14px'}}}%%
-"Compliant": 0
-"Non-Compliant": 2
+"Compliant": 1
+"Non-Compliant": 0
 
 ```
 
 | Compliant |  Non Compliant |  Conflict |  Exempt |  Compliance Rating |
 | :----: | :----: | :----: | :----: | :----: |
-|  0 | 2 | 0 | 0 | $\color{#FF0000}{\textsf 0\\%  \space (0 \space out \space of \space 2)}$ |
+|  0 | 0 | 0 | 0 | $\color{#008000}{\textsf 100\\%  \space (0 \space out \space of \space 0)}$ |
 
 
 :bulb: **Compliance Rating:**
@@ -48,14 +48,14 @@ pie title Resources Compliance State
 
 |  Initiative |  Reference Id |  Definition |  Initiative Assigned |  Compliance Rating |
 | :----- | :----- | :----- | :----- | :----- |
-|  [1f3afdf9-d0c9-4c3d-847f-89da613e70a8](init_1f3afdf9_d0c9_4c3d_847f_89da613e70a8) | `gcWindowsDiskEncryptionMonitoring` | [3dc5edcd-002d-444c-b216-e123bbfa37c0](def_3dc5edcd_002d_444c_b216_e123bbfa37c0) | TRUE | $\color{#FF0000}{\textsf 0\\%  \space (0 \space out \space of \space 1)}$ |
-|  [1f3afdf9-d0c9-4c3d-847f-89da613e70a8](init_1f3afdf9_d0c9_4c3d_847f_89da613e70a8) | `virtualMachinesAndVirtualMachineScaleSetsShouldHaveEncryptionAtHostEnabled` | [fc4d8e41-e223-45ea-9bf5-eada37891d87](def_fc4d8e41_e223_45ea_9bf5_eada37891d87) | TRUE | $\color{#FF0000}{\textsf 0\\%  \space (0 \space out \space of \space 1)}$ |
 |  [1f3afdf9-d0c9-4c3d-847f-89da613e70a8](init_1f3afdf9_d0c9_4c3d_847f_89da613e70a8) | `clusterProtectionLevelInServiceFabricMonitoring` | [617c02be-7f02-4efd-8836-3180d47b6c68](def_617c02be_7f02_4efd_8836_3180d47b6c68) | TRUE | $\color{#008000}{\textsf 100\\%  \space (0 \space out \space of \space 0)}$ |
 |  [1f3afdf9-d0c9-4c3d-847f-89da613e70a8](init_1f3afdf9_d0c9_4c3d_847f_89da613e70a8) | `encryptionOfAutomationAccountMonitoring` | [3657f5a0-770e-44a3-b44e-9431ba1e9735](def_3657f5a0_770e_44a3_b44e_9431ba1e9735) | TRUE | $\color{#008000}{\textsf 100\\%  \space (0 \space out \space of \space 0)}$ |
 |  [1f3afdf9-d0c9-4c3d-847f-89da613e70a8](init_1f3afdf9_d0c9_4c3d_847f_89da613e70a8) | `sqlDbEncryptionMonitoring` | [17k78e20-9358-41c9-923c-fb736d382a12](def_17k78e20_9358_41c9_923c_fb736d382a12) | TRUE | $\color{#008000}{\textsf 100\\%  \space (0 \space out \space of \space 0)}$ |
 |  [1f3afdf9-d0c9-4c3d-847f-89da613e70a8](init_1f3afdf9_d0c9_4c3d_847f_89da613e70a8) | `gcLinuxDiskEncryptionMonitoring` | [ca88aadc-6e2b-416c-9de2-5a0f01d1693f](def_ca88aadc_6e2b_416c_9de2_5a0f01d1693f) | TRUE | $\color{#008000}{\textsf 100\\%  \space (0 \space out \space of \space 0)}$ |
+|  [1f3afdf9-d0c9-4c3d-847f-89da613e70a8](init_1f3afdf9_d0c9_4c3d_847f_89da613e70a8) | `gcWindowsDiskEncryptionMonitoring` | [3dc5edcd-002d-444c-b216-e123bbfa37c0](def_3dc5edcd_002d_444c_b216_e123bbfa37c0) | TRUE | $\color{#008000}{\textsf 100\\%  \space (0 \space out \space of \space 0)}$ |
 |  [1f3afdf9-d0c9-4c3d-847f-89da613e70a8](init_1f3afdf9_d0c9_4c3d_847f_89da613e70a8) | `mySqlServerADAdminisMonitoring` | [146412e9-005c-472b-9e48-c87b72ac229e](def_146412e9_005c_472b_9e48_c87b72ac229e) | TRUE | $\color{#008000}{\textsf 100\\%  \space (0 \space out \space of \space 0)}$ |
 |  [1f3afdf9-d0c9-4c3d-847f-89da613e70a8](init_1f3afdf9_d0c9_4c3d_847f_89da613e70a8) | `mySqlServerADOnlyEnabledMonitoring` | [40e85574-ef33-47e8-a854-7a65c7500560](def_40e85574_ef33_47e8_a854_7a65c7500560) | TRUE | $\color{#008000}{\textsf 100\\%  \space (0 \space out \space of \space 0)}$ |
+|  [1f3afdf9-d0c9-4c3d-847f-89da613e70a8](init_1f3afdf9_d0c9_4c3d_847f_89da613e70a8) | `virtualMachinesAndVirtualMachineScaleSetsShouldHaveEncryptionAtHostEnabled` | [fc4d8e41-e223-45ea-9bf5-eada37891d87](def_fc4d8e41_e223_45ea_9bf5_eada37891d87) | TRUE | $\color{#008000}{\textsf 100\\%  \space (0 \space out \space of \space 0)}$ |
 </details>
 
 ## CUSTOMER ACTIONS

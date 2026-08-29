@@ -22,14 +22,14 @@
 ```mermaid
 pie title Resources Compliance State
 %%{init: {'theme': 'base', 'themeVariables': { 'pie1': '#428000', 'pie2': '#FF0000', 'pieTitleTextSize': '20px', 'pieStrokeWidth': '1px', 'pieOuterStrokeWidth': '1px', 'pieLegendTextSize': '14px'}}}%%
-"Compliant": 0
-"Non-Compliant": 2
+"Compliant": 1
+"Non-Compliant": 0
 
 ```
 
 | Compliant |  Non Compliant |  Conflict |  Exempt |  Compliance Rating |
 | :----: | :----: | :----: | :----: | :----: |
-|  0 | 2 | 0 | 0 | $\color{#FF0000}{\textsf 0\\%  \space (0 \space out \space of \space 2)}$ |
+|  0 | 0 | 0 | 0 | $\color{#008000}{\textsf 100\\%  \space (0 \space out \space of \space 0)}$ |
 
 
 :bulb: **Compliance Rating:**
@@ -48,10 +48,10 @@ pie title Resources Compliance State
 
 |  Initiative |  Reference Id |  Definition |  Initiative Assigned |  Compliance Rating |
 | :----- | :----- | :----- | :----- | :----- |
-|  [1f3afdf9-d0c9-4c3d-847f-89da613e70a8](init_1f3afdf9_d0c9_4c3d_847f_89da613e70a8) | `serverVulnerabilityAssessment` | [501541f7-f7e7-4cd6-868c-4190fdad3ac9](def_501541f7_f7e7_4cd6_868c_4190fdad3ac9) | TRUE | $\color{#FF0000}{\textsf 0\\%  \space (0 \space out \space of \space 1)}$ |
-|  [1f3afdf9-d0c9-4c3d-847f-89da613e70a8](init_1f3afdf9_d0c9_4c3d_847f_89da613e70a8) | `serverSecretFindingsMonitoring` | [3ac7c827-eea2-4bde-acc7-9568cd320efa](def_3ac7c827_eea2_4bde_acc7_9568cd320efa) | TRUE | $\color{#FF0000}{\textsf 0\\%  \space (0 \space out \space of \space 1)}$ |
+|  [1f3afdf9-d0c9-4c3d-847f-89da613e70a8](init_1f3afdf9_d0c9_4c3d_847f_89da613e70a8) | `serverVulnerabilityAssessment` | [501541f7-f7e7-4cd6-868c-4190fdad3ac9](def_501541f7_f7e7_4cd6_868c_4190fdad3ac9) | TRUE | $\color{#008000}{\textsf 100\\%  \space (0 \space out \space of \space 0)}$ |
 |  [1f3afdf9-d0c9-4c3d-847f-89da613e70a8](init_1f3afdf9_d0c9_4c3d_847f_89da613e70a8) | `vulnerabilityAssessmentOnServerMonitoring` | [ef2a8f2a-b3d9-49cd-a8a8-9a3aaaf647d9](def_ef2a8f2a_b3d9_49cd_a8a8_9a3aaaf647d9) | TRUE | $\color{#008000}{\textsf 100\\%  \space (0 \space out \space of \space 0)}$ |
 |  [1f3afdf9-d0c9-4c3d-847f-89da613e70a8](init_1f3afdf9_d0c9_4c3d_847f_89da613e70a8) | `vulnerabilityAssessmentOnManagedInstanceMonitoring` | [1b7aa243-30e4-4c9e-bca8-d0d3022b634a](def_1b7aa243_30e4_4c9e_bca8_d0d3022b634a) | TRUE | $\color{#008000}{\textsf 100\\%  \space (0 \space out \space of \space 0)}$ |
+|  [1f3afdf9-d0c9-4c3d-847f-89da613e70a8](init_1f3afdf9_d0c9_4c3d_847f_89da613e70a8) | `serverSecretFindingsMonitoring` | [3ac7c827-eea2-4bde-acc7-9568cd320efa](def_3ac7c827_eea2_4bde_acc7_9568cd320efa) | TRUE | $\color{#008000}{\textsf 100\\%  \space (0 \space out \space of \space 0)}$ |
 </details>
 
 ## CUSTOMER ACTIONS

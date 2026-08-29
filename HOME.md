@@ -20,14 +20,14 @@ The application team can use this wiki to understand the restriction and require
 ```mermaid
 pie title Resources Compliance State
 %%{init: {'theme': 'base', 'themeVariables': { 'pie1': '#428000', 'pie2': '#FF0000', 'pieTitleTextSize': '20px', 'pieStrokeWidth': '1px', 'pieOuterStrokeWidth': '1px', 'pieLegendTextSize': '14px'}}}%%
-"Compliant": 5
-"Non-Compliant": 3
+"Compliant": 1
+"Non-Compliant": 1
 
 ```
 
 | Compliant |  Non Compliant |  Conflict |  Exempt |  Compliance Rating |
 | :----: | :----: | :----: | :----: | :----: |
-|  5 | 3 | 0 | 0 | $\color{#FF0000}{\textsf 62\\%  \space (5 \space out \space of \space 8)}$ |
+|  1 | 1 | 0 | 0 | $\color{#FF0000}{\textsf 50\\%  \space (1 \space out \space of \space 2)}$ |
 
 
 :bulb: **Compliance Rating:**

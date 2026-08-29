@@ -22,7 +22,7 @@ The category is defined via the category property in the policy initiative metad
 
 |  Name |  Initiatives |  Mapped Controls |  Compliance Rate |
 | :----- | :----: | :----: | :----- |
-|  [Security Center](polcat_security-center) | 1 | 85 | $\color{#FF0000}{\textsf 0\\%  \space (0 \space out \space of \space 3)}$ |
+|  [Security Center](polcat_security-center) | 1 | 85 | $\color{#FF0000}{\textsf 0\\%  \space (0 \space out \space of \space 1)}$ |
 
 
 

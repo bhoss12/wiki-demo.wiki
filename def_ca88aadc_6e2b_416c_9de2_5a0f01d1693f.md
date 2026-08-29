@@ -31,7 +31,7 @@
   </tr>
   <tr>
     <th>guestConfiguration</th>
-    <td>@{name=AzureLinuxVMEncryptionCompliance; version=1.*}</td>
+    <td>@{version=1.*; name=AzureLinuxVMEncryptionCompliance}</td>
   </tr>
   <tr>
     <th>requiredProviders</th>
@@ -101,8 +101,8 @@
     "metadata": {
       "category": "Guest Configuration",
       "guestConfiguration": {
-        "name": "AzureLinuxVMEncryptionCompliance",
-        "version": "1.*"
+        "version": "1.*",
+        "name": "AzureLinuxVMEncryptionCompliance"
       },
       "requiredProviders": [
         "Microsoft.GuestConfiguration"
@@ -337,8 +337,8 @@
       "then": {
         "effect": "[parameters('effect')]",
         "details": {
-          "name": "AzureLinuxVMEncryptionCompliance",
           "type": "Microsoft.GuestConfiguration/guestConfigurationAssignments",
+          "name": "AzureLinuxVMEncryptionCompliance",
           "existenceCondition": {
             "field": "Microsoft.GuestConfiguration/guestConfigurationAssignments/complianceStatus",
             "equals": "Compliant"

@@ -119,8 +119,8 @@
       "then": {
         "effect": "[parameters('effect')]",
         "details": {
-          "name": "483f12ed-ae23-447e-a2de-a67a10db4353",
           "type": "Microsoft.Security/assessments",
+          "name": "483f12ed-ae23-447e-a2de-a67a10db4353",
           "existenceCondition": {
             "field": "Microsoft.Security/assessments/status.code",
             "in": [

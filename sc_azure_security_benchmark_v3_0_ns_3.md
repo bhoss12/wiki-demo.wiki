@@ -22,14 +22,14 @@
 ```mermaid
 pie title Resources Compliance State
 %%{init: {'theme': 'base', 'themeVariables': { 'pie1': '#428000', 'pie2': '#FF0000', 'pieTitleTextSize': '20px', 'pieStrokeWidth': '1px', 'pieOuterStrokeWidth': '1px', 'pieLegendTextSize': '14px'}}}%%
-"Compliant": 0
-"Non-Compliant": 3
+"Compliant": 1
+"Non-Compliant": 0
 
 ```
 
 | Compliant |  Non Compliant |  Conflict |  Exempt |  Compliance Rating |
 | :----: | :----: | :----: | :----: | :----: |
-|  0 | 3 | 0 | 0 | $\color{#FF0000}{\textsf 0\\%  \space (0 \space out \space of \space 3)}$ |
+|  0 | 0 | 0 | 0 | $\color{#008000}{\textsf 100\\%  \space (0 \space out \space of \space 0)}$ |
 
 
 :bulb: **Compliance Rating:**
@@ -48,9 +48,9 @@ pie title Resources Compliance State
 
 |  Initiative |  Reference Id |  Definition |  Initiative Assigned |  Compliance Rating |
 | :----- | :----- | :----- | :----- | :----- |
-|  [1f3afdf9-d0c9-4c3d-847f-89da613e70a8](init_1f3afdf9_d0c9_4c3d_847f_89da613e70a8) | `jitNetworkAccessMonitoring` | [b0f33259-77d7-4c9e-aac6-3aabcfae693c](def_b0f33259_77d7_4c9e_aac6_3aabcfae693c) | TRUE | $\color{#FF0000}{\textsf 0\\%  \space (0 \space out \space of \space 1)}$ |
-|  [1f3afdf9-d0c9-4c3d-847f-89da613e70a8](init_1f3afdf9_d0c9_4c3d_847f_89da613e70a8) | `restrictAccessToManagementPortsMonitoring` | [22730e10-96f6-4aac-ad84-9383d35b5917](def_22730e10_96f6_4aac_ad84_9383d35b5917) | TRUE | $\color{#FF0000}{\textsf 0\\%  \space (0 \space out \space of \space 1)}$ |
-|  [1f3afdf9-d0c9-4c3d-847f-89da613e70a8](init_1f3afdf9_d0c9_4c3d_847f_89da613e70a8) | `disableIPForwardingMonitoring` | [bd352bd5-2853-4985-bf0d-73806b4a5744](def_bd352bd5_2853_4985_bf0d_73806b4a5744) | TRUE | $\color{#FF0000}{\textsf 0\\%  \space (0 \space out \space of \space 1)}$ |
+|  [1f3afdf9-d0c9-4c3d-847f-89da613e70a8](init_1f3afdf9_d0c9_4c3d_847f_89da613e70a8) | `jitNetworkAccessMonitoring` | [b0f33259-77d7-4c9e-aac6-3aabcfae693c](def_b0f33259_77d7_4c9e_aac6_3aabcfae693c) | TRUE | $\color{#008000}{\textsf 100\\%  \space (0 \space out \space of \space 0)}$ |
+|  [1f3afdf9-d0c9-4c3d-847f-89da613e70a8](init_1f3afdf9_d0c9_4c3d_847f_89da613e70a8) | `restrictAccessToManagementPortsMonitoring` | [22730e10-96f6-4aac-ad84-9383d35b5917](def_22730e10_96f6_4aac_ad84_9383d35b5917) | TRUE | $\color{#008000}{\textsf 100\\%  \space (0 \space out \space of \space 0)}$ |
+|  [1f3afdf9-d0c9-4c3d-847f-89da613e70a8](init_1f3afdf9_d0c9_4c3d_847f_89da613e70a8) | `disableIPForwardingMonitoring` | [bd352bd5-2853-4985-bf0d-73806b4a5744](def_bd352bd5_2853_4985_bf0d_73806b4a5744) | TRUE | $\color{#008000}{\textsf 100\\%  \space (0 \space out \space of \space 0)}$ |
 |  [1f3afdf9-d0c9-4c3d-847f-89da613e70a8](init_1f3afdf9_d0c9_4c3d_847f_89da613e70a8) | `AzureFirewallEffect` | [fc5e4038-4584-4632-8c85-c0448d374b2c](def_fc5e4038_4584_4632_8c85_c0448d374b2c) | TRUE | $\color{#008000}{\textsf 100\\%  \space (0 \space out \space of \space 0)}$ |
 </details>
 

@@ -23,13 +23,13 @@
 pie title Resources Compliance State
 %%{init: {'theme': 'base', 'themeVariables': { 'pie1': '#428000', 'pie2': '#FF0000', 'pieTitleTextSize': '20px', 'pieStrokeWidth': '1px', 'pieOuterStrokeWidth': '1px', 'pieLegendTextSize': '14px'}}}%%
 "Compliant": 1
-"Non-Compliant": 2
+"Non-Compliant": 0
 
 ```
 
 | Compliant |  Non Compliant |  Conflict |  Exempt |  Compliance Rating |
 | :----: | :----: | :----: | :----: | :----: |
-|  1 | 2 | 0 | 0 | $\color{#FF0000}{\textsf 33\\%  \space (1 \space out \space of \space 3)}$ |
+|  0 | 0 | 0 | 0 | $\color{#008000}{\textsf 100\\%  \space (0 \space out \space of \space 0)}$ |
 
 
 :bulb: **Compliance Rating:**
@@ -48,10 +48,10 @@ pie title Resources Compliance State
 
 |  Initiative |  Reference Id |  Definition |  Initiative Assigned |  Compliance Rating |
 | :----- | :----- | :----- | :----- | :----- |
-|  [1f3afdf9-d0c9-4c3d-847f-89da613e70a8](init_1f3afdf9_d0c9_4c3d_847f_89da613e70a8) | `systemUpdatesV2Monitoring` | [f85bf3e0-d513-442e-89c3-1784ad63382b](def_f85bf3e0_d513_442e_89c3_1784ad63382b) | TRUE | $\color{#FF0000}{\textsf 0\\%  \space (0 \space out \space of \space 1)}$ |
-|  [1f3afdf9-d0c9-4c3d-847f-89da613e70a8](init_1f3afdf9_d0c9_4c3d_847f_89da613e70a8) | `serverSqlDbVulnerabilityAssesmentMonitoring` | [6ba6d016-e7c3-4842-b8f2-4992ebc0d72d](def_6ba6d016_e7c3_4842_b8f2_4992ebc0d72d) | TRUE | $\color{#FF0000}{\textsf 0\\%  \space (0 \space out \space of \space 1)}$ |
-|  [1f3afdf9-d0c9-4c3d-847f-89da613e70a8](init_1f3afdf9_d0c9_4c3d_847f_89da613e70a8) | `systemUpdatesAutoAssessmentMode` | [bd876905-5b84-4f73-ab2d-2e7a7c4568d9](def_bd876905_5b84_4f73_ab2d_2e7a7c4568d9) | TRUE | $\color{#008000}{\textsf 100\\%  \space (1 \space out \space of \space 1)}$ |
+|  [1f3afdf9-d0c9-4c3d-847f-89da613e70a8](init_1f3afdf9_d0c9_4c3d_847f_89da613e70a8) | `systemUpdatesV2Monitoring` | [f85bf3e0-d513-442e-89c3-1784ad63382b](def_f85bf3e0_d513_442e_89c3_1784ad63382b) | TRUE | $\color{#008000}{\textsf 100\\%  \space (0 \space out \space of \space 0)}$ |
+|  [1f3afdf9-d0c9-4c3d-847f-89da613e70a8](init_1f3afdf9_d0c9_4c3d_847f_89da613e70a8) | `systemUpdatesAutoAssessmentMode` | [bd876905-5b84-4f73-ab2d-2e7a7c4568d9](def_bd876905_5b84_4f73_ab2d_2e7a7c4568d9) | TRUE | $\color{#008000}{\textsf 100\\%  \space (0 \space out \space of \space 0)}$ |
 |  [1f3afdf9-d0c9-4c3d-847f-89da613e70a8](init_1f3afdf9_d0c9_4c3d_847f_89da613e70a8) | `sqlDbVulnerabilityAssesmentMonitoring` | [feedbf84-6b99-488c-acc2-71c829aa5ffc](def_feedbf84_6b99_488c_acc2_71c829aa5ffc) | TRUE | $\color{#008000}{\textsf 100\\%  \space (0 \space out \space of \space 0)}$ |
+|  [1f3afdf9-d0c9-4c3d-847f-89da613e70a8](init_1f3afdf9_d0c9_4c3d_847f_89da613e70a8) | `serverSqlDbVulnerabilityAssesmentMonitoring` | [6ba6d016-e7c3-4842-b8f2-4992ebc0d72d](def_6ba6d016_e7c3_4842_b8f2_4992ebc0d72d) | TRUE | $\color{#008000}{\textsf 100\\%  \space (0 \space out \space of \space 0)}$ |
 |  [1f3afdf9-d0c9-4c3d-847f-89da613e70a8](init_1f3afdf9_d0c9_4c3d_847f_89da613e70a8) | `azureContainerRegistryVulnerabilityAssessment` | [090c7b07-b4ed-4561-ad20-e9075f3ccaff](def_090c7b07_b4ed_4561_ad20_e9075f3ccaff) | TRUE | $\color{#008000}{\textsf 100\\%  \space (0 \space out \space of \space 0)}$ |
 |  [1f3afdf9-d0c9-4c3d-847f-89da613e70a8](init_1f3afdf9_d0c9_4c3d_847f_89da613e70a8) | `kubernetesRunningImagesVulnerabilityMDVMAssessment` | [17f4b1cc-c55c-4d94-b1f9-2978f6ac2957](def_17f4b1cc_c55c_4d94_b1f9_2978f6ac2957) | TRUE | $\color{#008000}{\textsf 100\\%  \space (0 \space out \space of \space 0)}$ |
 </details>

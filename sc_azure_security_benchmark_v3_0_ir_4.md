@@ -29,7 +29,7 @@ pie title Resources Compliance State
 
 | Compliant |  Non Compliant |  Conflict |  Exempt |  Compliance Rating |
 | :----: | :----: | :----: | :----: | :----: |
-|  1 | 0 | 0 | 0 | $\color{#008000}{\textsf 100\\%  \space (1 \space out \space of \space 1)}$ |
+|  0 | 0 | 0 | 0 | $\color{#008000}{\textsf 100\\%  \space (0 \space out \space of \space 0)}$ |
 
 
 :bulb: **Compliance Rating:**
@@ -48,7 +48,7 @@ pie title Resources Compliance State
 
 |  Initiative |  Reference Id |  Definition |  Initiative Assigned |  Compliance Rating |
 | :----- | :----- | :----- | :----- | :----- |
-|  [1f3afdf9-d0c9-4c3d-847f-89da613e70a8](init_1f3afdf9_d0c9_4c3d_847f_89da613e70a8) | `networkWatcherShouldBeEnabledMonitoringEffect` | [b6e2945c-0b7b-40f5-9233-7a5323b5cdc6](def_b6e2945c_0b7b_40f5_9233_7a5323b5cdc6) | TRUE | $\color{#008000}{\textsf 100\\%  \space (1 \space out \space of \space 1)}$ |
+|  [1f3afdf9-d0c9-4c3d-847f-89da613e70a8](init_1f3afdf9_d0c9_4c3d_847f_89da613e70a8) | `networkWatcherShouldBeEnabledMonitoringEffect` | [b6e2945c-0b7b-40f5-9233-7a5323b5cdc6](def_b6e2945c_0b7b_40f5_9233_7a5323b5cdc6) | TRUE | $\color{#008000}{\textsf 100\\%  \space (0 \space out \space of \space 0)}$ |
 </details>
 
 ## CUSTOMER ACTIONS
