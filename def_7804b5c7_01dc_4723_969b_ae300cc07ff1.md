@@ -100,11 +100,11 @@
           "Audit",
           "Disabled"
         ],
-        "defaultValue": "Audit",
         "metadata": {
           "description": "The effect determines what happens when the policy rule is evaluated to match.",
           "displayName": "Effect"
         },
+        "defaultValue": "Audit",
         "type": "String"
       }
     },

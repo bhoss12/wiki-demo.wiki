@@ -101,11 +101,11 @@
           "Deny",
           "Disabled"
         ],
-        "defaultValue": "Deny",
         "metadata": {
           "description": "The desired effect of the policy.",
           "displayName": "Policy Effect"
         },
+        "defaultValue": "Deny",
         "type": "String"
       }
     },

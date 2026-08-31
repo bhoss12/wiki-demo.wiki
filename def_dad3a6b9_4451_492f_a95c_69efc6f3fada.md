@@ -106,11 +106,11 @@
           "Disabled",
           "AuditIfNotExists"
         ],
-        "defaultValue": "AuditIfNotExists",
         "metadata": {
           "description": "Enable or disable the execution of the policy",
           "displayName": "Effect"
         },
+        "defaultValue": "AuditIfNotExists",
         "type": "String"
       }
     },

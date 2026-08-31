@@ -117,11 +117,11 @@
           "AuditIfNotExists",
           "Disabled"
         ],
-        "defaultValue": "AuditIfNotExists",
         "metadata": {
           "description": "Enable or disable the execution of this policy",
           "displayName": "Effect"
         },
+        "defaultValue": "AuditIfNotExists",
         "type": "String"
       }
     },
@@ -338,11 +338,11 @@
         "effect": "[parameters('effect')]",
         "details": {
           "type": "Microsoft.GuestConfiguration/guestConfigurationAssignments",
-          "name": "AzureLinuxVMEncryptionCompliance",
           "existenceCondition": {
             "field": "Microsoft.GuestConfiguration/guestConfigurationAssignments/complianceStatus",
             "equals": "Compliant"
-          }
+          },
+          "name": "AzureLinuxVMEncryptionCompliance"
         }
       }
     },

@@ -22,14 +22,14 @@
 ```mermaid
 pie title Resources Compliance State
 %%{init: {'theme': 'base', 'themeVariables': { 'pie1': '#428000', 'pie2': '#FF0000', 'pieTitleTextSize': '20px', 'pieStrokeWidth': '1px', 'pieOuterStrokeWidth': '1px', 'pieLegendTextSize': '14px'}}}%%
-"Compliant": 0
-"Non-Compliant": 4
+"Compliant": 1
+"Non-Compliant": 3
 
 ```
 
 | Compliant |  Non Compliant |  Conflict |  Exempt |  Compliance Rating |
 | :----: | :----: | :----: | :----: | :----: |
-|  0 | 4 | 0 | 0 | $\color{#FF0000}{\textsf 0\\%  \space (0 \space out \space of \space 4)}$ |
+|  1 | 3 | 0 | 0 | $\color{#FF0000}{\textsf 25\\%  \space (1 \space out \space of \space 4)}$ |
 
 
 :bulb: **Compliance Rating:**
@@ -48,10 +48,10 @@ pie title Resources Compliance State
 
 |  Initiative |  Reference Id |  Definition |  Initiative Assigned |  Compliance Rating |
 | :----- | :----- | :----- | :----- | :----- |
-|  [1f3afdf9-d0c9-4c3d-847f-89da613e70a8](init_1f3afdf9_d0c9_4c3d_847f_89da613e70a8) | `identityDesignateLessThanOwnersMonitoring` | [4f11b553-d42e-4e3a-89be-32ca364cad4c](def_4f11b553_d42e_4e3a_89be_32ca364cad4c) | TRUE | $\color{#FF0000}{\textsf 0\\%  \space (0 \space out \space of \space 1)}$ |
 |  [1f3afdf9-d0c9-4c3d-847f-89da613e70a8](init_1f3afdf9_d0c9_4c3d_847f_89da613e70a8) | `identityDesignateMoreThanOneOwnerMonitoring` | [09024ccc-0c5f-475e-9457-b7c0d9ed487b](def_09024ccc_0c5f_475e_9457_b7c0d9ed487b) | TRUE | $\color{#FF0000}{\textsf 0\\%  \space (0 \space out \space of \space 1)}$ |
 |  [1f3afdf9-d0c9-4c3d-847f-89da613e70a8](init_1f3afdf9_d0c9_4c3d_847f_89da613e70a8) | `identityRemoveDeprecatedAccountWithOwnerPermissionsMonitoringNew` | [0cfea604-3201-4e14-88fc-fae4c427a6c5](def_0cfea604_3201_4e14_88fc_fae4c427a6c5) | TRUE | $\color{#FF0000}{\textsf 0\\%  \space (0 \space out \space of \space 1)}$ |
 |  [1f3afdf9-d0c9-4c3d-847f-89da613e70a8](init_1f3afdf9_d0c9_4c3d_847f_89da613e70a8) | `identityRemoveExternalAccountWithOwnerPermissionsMonitoringNew` | [339353f6-2387-4a45-abe4-7f529d121046](def_339353f6_2387_4a45_abe4_7f529d121046) | TRUE | $\color{#FF0000}{\textsf 0\\%  \space (0 \space out \space of \space 1)}$ |
+|  [1f3afdf9-d0c9-4c3d-847f-89da613e70a8](init_1f3afdf9_d0c9_4c3d_847f_89da613e70a8) | `identityDesignateLessThanOwnersMonitoring` | [4f11b553-d42e-4e3a-89be-32ca364cad4c](def_4f11b553_d42e_4e3a_89be_32ca364cad4c) | TRUE | $\color{#008000}{\textsf 100\\%  \space (1 \space out \space of \space 1)}$ |
 </details>
 
 ## CUSTOMER ACTIONS

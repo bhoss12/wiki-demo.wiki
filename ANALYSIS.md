@@ -36,14 +36,14 @@ The following unique control IDs have mapped to assigned policies:
 ```mermaid
 pie title Resource Compliance State
 %%{init: {'theme': 'base', 'themeVariables': { 'pie1': '#428000', 'pie2': '#FF0000', 'pieTitleTextSize': '20px', 'pieStrokeWidth': '1px', 'pieOuterStrokeWidth': '1px', 'pieLegendTextSize': '14px'}}}%%
-"Compliant": 0
-"Non-Compliant": 63
+"Compliant": 1
+"Non-Compliant": 62
 
 ```
 
 | Compliant |  Non Compliant |  Conflict |  Exempt |  Compliance Rating |
 | :----: | :----: | :----: | :----: | :----: |
-|  0 | 63 | 0 | 0 | $\color{#FF0000}{\textsf 0\\%  \space (0 \space out \space of \space 63)}$ |
+|  1 | 62 | 0 | 0 | $\color{#FF0000}{\textsf 2\\%  \space (1 \space out \space of \space 63)}$ |
 
 
 :bulb: **Compliance Rating:**
@@ -65,8 +65,8 @@ pie title Resource Compliance State
 |  `Microsoft cloud security benchmark IR-3` | [IR-3 Detection and analysis - create incidents based on high-quality alerts](sc_azure_security_benchmark_v3_0_ir_3) | Incident Response | 17 | $\color{#FF0000}{\textsf 0\\%  \space (0 \space out \space of \space 11)}$ | <ul><li>`Security Center`</li></ul> |
 |  `Microsoft cloud security benchmark LT-1` | [LT-1 Enable threat detection capabilities](sc_azure_security_benchmark_v3_0_lt_1) | Logging and Threat Detection | 20 | $\color{#FF0000}{\textsf 0\\%  \space (0 \space out \space of \space 11)}$ | <ul><li>`Security Center`</li></ul> |
 |  `Microsoft cloud security benchmark LT-2` | [LT-2 Enable threat detection for identity and access management](sc_azure_security_benchmark_v3_0_lt_2) | Logging and Threat Detection | 19 | $\color{#FF0000}{\textsf 0\\%  \space (0 \space out \space of \space 10)}$ | <ul><li>`Security Center`</li></ul> |
-|  `Microsoft cloud security benchmark PA-1` | [PA-1 Separate and limit highly privileged/administrative users](sc_azure_security_benchmark_v3_0_pa_1) | Privileged Access | 4 | $\color{#FF0000}{\textsf 0\\%  \space (0 \space out \space of \space 4)}$ | <ul><li>`Security Center`</li></ul> |
 |  `Microsoft cloud security benchmark PA-4` | [PA-4 Review and reconcile user access regularly](sc_azure_security_benchmark_v3_0_pa_4) | Privileged Access | 5 | $\color{#FF0000}{\textsf 0\\%  \space (0 \space out \space of \space 5)}$ | <ul><li>`Security Center`</li></ul> |
+|  `Microsoft cloud security benchmark PA-1` | [PA-1 Separate and limit highly privileged/administrative users](sc_azure_security_benchmark_v3_0_pa_1) | Privileged Access | 4 | $\color{#FF0000}{\textsf 25\\%  \space (1 \space out \space of \space 4)}$ | <ul><li>`Security Center`</li></ul> |
 |  `Microsoft cloud security benchmark AM-2` | [AM-2 Use only approved services ](sc_azure_security_benchmark_v3_0_am_2) | Asset Management | 3 | $\color{#008000}{\textsf 100\\%  \space (0 \space out \space of \space 0)}$ | <ul><li>`Security Center`</li></ul> |
 |  `Microsoft cloud security benchmark AM-3` | [AM-3 Ensure security of asset lifecycle management ](sc_azure_security_benchmark_v3_0_am_3) | Asset Management | 1 | $\color{#008000}{\textsf 100\\%  \space (0 \space out \space of \space 0)}$ | <ul><li>`Security Center`</li></ul> |
 |  `Microsoft cloud security benchmark BR-1` | [BR-1 Ensure regular automated backups](sc_azure_security_benchmark_v3_0_br_1) | Backup and Recovery | 4 | $\color{#008000}{\textsf 100\\%  \space (0 \space out \space of \space 0)}$ | <ul><li>`Security Center`</li></ul> |

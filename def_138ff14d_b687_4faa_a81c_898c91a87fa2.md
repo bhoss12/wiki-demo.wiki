@@ -107,19 +107,19 @@
           "AuditIfNotExists",
           "Disabled"
         ],
-        "defaultValue": "AuditIfNotExists",
         "metadata": {
           "description": "Enable or disable the execution of the policy",
           "displayName": "Effect"
         },
+        "defaultValue": "AuditIfNotExists",
         "type": "String"
       },
       "requiredRetentionDays": {
-        "defaultValue": "365",
         "metadata": {
           "description": "The required resource logs retention in days if exporting to an Azure Storage account",
           "displayName": "Required retention (days)"
         },
+        "defaultValue": "365",
         "type": "String"
       }
     },

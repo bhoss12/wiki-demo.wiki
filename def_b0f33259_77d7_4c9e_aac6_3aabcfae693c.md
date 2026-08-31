@@ -100,11 +100,11 @@
           "AuditIfNotExists",
           "Disabled"
         ],
-        "defaultValue": "AuditIfNotExists",
         "metadata": {
           "description": "Enable or disable the execution of the policy",
           "displayName": "Effect"
         },
+        "defaultValue": "AuditIfNotExists",
         "type": "String"
       }
     },
@@ -117,14 +117,14 @@
         "effect": "[parameters('effect')]",
         "details": {
           "type": "Microsoft.Security/assessments",
-          "name": "805651bc-6ecd-4c73-9b55-97a19d0582d0",
           "existenceCondition": {
             "field": "Microsoft.Security/assessments/status.code",
             "in": [
               "NotApplicable",
               "Healthy"
             ]
-          }
+          },
+          "name": "805651bc-6ecd-4c73-9b55-97a19d0582d0"
         }
       }
     },

@@ -135,11 +135,11 @@
           "AuditIfNotExists",
           "Disabled"
         ],
-        "defaultValue": "AuditIfNotExists",
         "metadata": {
           "description": "Enable or disable the execution of this policy",
           "displayName": "Effect"
         },
+        "defaultValue": "AuditIfNotExists",
         "type": "String"
       },
       "IncludeArcMachines": {
@@ -147,20 +147,20 @@
           "true",
           "false"
         ],
-        "defaultValue": "false",
         "metadata": {
           "description": "By selecting this option, you agree to be charged monthly per Arc connected machine.",
           "displayName": "Include Arc connected servers",
           "portalReview": "true"
         },
+        "defaultValue": "false",
         "type": "String"
       },
       "BaselineSettings": {
         "metadata": {
           "description": "A customized Baseline Security JSON payload, for customizing security rules",
           "displayName": "Baseline Settings",
-          "portalReview": "true",
-          "strongType": "MachineConfiguration/BaselineSettings"
+          "strongType": "MachineConfiguration/BaselineSettings",
+          "portalReview": "true"
         },
         "type": "String"
       }
@@ -369,7 +369,6 @@
         "effect": "[parameters('effect')]",
         "details": {
           "type": "Microsoft.GuestConfiguration/guestConfigurationAssignments",
-          "name": "AzureWindowsBaseline",
           "existenceCondition": {
             "allOf": [
               {
@@ -381,7 +380,8 @@
                 "equals": "[base64(concat('AzureWindowsBaseline;BaselineSettings', '=', parameters('BaselineSettings')))]"
               }
             ]
-          }
+          },
+          "name": "AzureWindowsBaseline"
         }
       }
     },

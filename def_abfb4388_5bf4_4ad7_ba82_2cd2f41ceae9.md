@@ -100,11 +100,11 @@
           "AuditIfNotExists",
           "Disabled"
         ],
-        "defaultValue": "AuditIfNotExists",
         "metadata": {
           "description": "Enable or disable the execution of the policy",
           "displayName": "Effect"
         },
+        "defaultValue": "AuditIfNotExists",
         "type": "String"
       }
     },
@@ -125,11 +125,11 @@
         "effect": "[parameters('effect')]",
         "details": {
           "type": "Microsoft.Sql/servers/securityAlertPolicies",
-          "name": "Default",
           "existenceCondition": {
             "field": "Microsoft.Sql/servers/securityAlertPolicies/state",
             "equals": "Enabled"
-          }
+          },
+          "name": "Default"
         }
       }
     },

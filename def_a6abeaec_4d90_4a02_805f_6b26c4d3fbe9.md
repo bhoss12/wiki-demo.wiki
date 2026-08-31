@@ -109,12 +109,12 @@
           "Deny",
           "Disabled"
         ],
-        "defaultValue": "Audit",
         "metadata": {
           "description": "The Deny effect has been deprecated for this policy given that the simultaneous creation of a Key Vault and its associated private endpoint is not possible. Therefore, Deny prevents the creation of any new Key Vault.",
           "displayName": "[Deprecated]: Effect",
           "deprecated": true
         },
+        "defaultValue": "Audit",
         "type": "String"
       },
       "audit_effect": {
@@ -122,11 +122,11 @@
           "Audit",
           "Disabled"
         ],
-        "defaultValue": "Audit",
         "metadata": {
           "description": "Enable or disable the execution of the policy",
           "displayName": "Effect"
         },
+        "defaultValue": "Audit",
         "type": "String"
       }
     },

@@ -100,11 +100,11 @@
           "AuditIfNotExists",
           "Disabled"
         ],
-        "defaultValue": "AuditIfNotExists",
         "metadata": {
           "description": "Enable or disable the execution of the policy",
           "displayName": "Effect"
         },
+        "defaultValue": "AuditIfNotExists",
         "type": "String"
       }
     },
@@ -125,11 +125,11 @@
         "effect": "[parameters('effect')]",
         "details": {
           "type": "Microsoft.Web/sites/config",
-          "name": "web",
           "existenceCondition": {
             "field": "Microsoft.Web/sites/config/minTlsVersion",
             "greaterOrEquals": "1.2"
-          }
+          },
+          "name": "web"
         }
       }
     },

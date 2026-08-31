@@ -107,11 +107,11 @@
           "AuditIfNotExists",
           "Disabled"
         ],
-        "defaultValue": "AuditIfNotExists",
         "metadata": {
           "description": "Enable or disable the execution of the policy",
           "displayName": "Effect"
         },
+        "defaultValue": "AuditIfNotExists",
         "type": "String"
       },
       "setting": {
@@ -119,10 +119,10 @@
           "enabled",
           "disabled"
         ],
-        "defaultValue": "enabled",
         "metadata": {
           "displayName": "Desired Auditing setting"
         },
+        "defaultValue": "enabled",
         "type": "String"
       }
     },
@@ -143,11 +143,11 @@
         "effect": "[parameters('effect')]",
         "details": {
           "type": "Microsoft.Sql/servers/auditingSettings",
-          "name": "default",
           "existenceCondition": {
             "field": "Microsoft.Sql/auditingSettings.state",
             "equals": "[parameters('setting')]"
-          }
+          },
+          "name": "default"
         }
       }
     },

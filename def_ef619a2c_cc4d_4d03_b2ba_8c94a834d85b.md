@@ -109,11 +109,11 @@
           "Deny",
           "Disabled"
         ],
-        "defaultValue": "Audit",
         "metadata": {
           "description": "Enable or disable the execution of the policy",
           "displayName": "Effect"
         },
+        "defaultValue": "Audit",
         "type": "String"
       },
       "evaluatedSkuNames": {
@@ -124,14 +124,14 @@
           "Premium",
           "Consumption"
         ],
-        "defaultValue": [
-          "Developer",
-          "Premium"
-        ],
         "metadata": {
           "description": "List of API Management SKUs against which this policy will be evaluated.",
           "displayName": "API Management SKU Names"
         },
+        "defaultValue": [
+          "Developer",
+          "Premium"
+        ],
         "type": "Array"
       }
     },

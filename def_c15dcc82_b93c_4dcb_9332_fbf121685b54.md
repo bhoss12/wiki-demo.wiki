@@ -101,11 +101,11 @@
           "Disabled",
           "Deny"
         ],
-        "defaultValue": "Audit",
         "metadata": {
           "description": "Enable or disable the execution of the policy",
           "displayName": "Effect"
         },
+        "defaultValue": "Audit",
         "type": "String"
       }
     },
